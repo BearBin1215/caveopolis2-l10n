@@ -11,7 +11,7 @@ from typing import Any, Iterable
 ROOT = Path(__file__).resolve().parent.parent
 REFERENCES = ROOT / ".agents" / "references"
 MODS = REFERENCES / "mods"
-MODPACK = REFERENCES / "Caveopolis-2-1.0"
+MODPACK = REFERENCES / "Caveopolis-2-1.1"
 OVERRIDES = MODPACK / "overrides"
 I18N = REFERENCES / "i18n-resourcepack" / "Minecraft-Mod-Language-Modpack-Converted-26.1.2"
 
@@ -24,8 +24,8 @@ KUBEJS = ROOT / "kubejs"
 REPORTS = ROOT / "reports"
 DIST = ROOT / "dist"
 
-MODPACK_VERSION = "1.0"
-RELEASE_VERSION = "1.0-r2"
+MODPACK_VERSION = "1.1"
+RELEASE_VERSION = "1.1-r1"
 
 # 命名空间到模组 jar 文件名前缀的映射，只列出作者模组。
 AUTHOR_MODS = {
