@@ -15,11 +15,11 @@
   ],
   "task.640B1C13B75E2BB3.title": "村民",
   "quest.30F8F683DD0858B1.quest_desc": [
-    "简单的自动化",
+    "简单的自动化。需要允许假玩家，方块破坏器才能在已认领的区块内破坏方块",
     "",
     "&8───────────────",
     "",
-    "Simple Automation"
+    "Simple Automation. You need to enable fake players in order for the Block Breaker to break blocks in claimed chunks"
   ],
   "quest.576E4244C4907C89.quest_desc": [
     "在&l过滤&r&#8B4513&l纯化泥土&r&r时可以获得",
